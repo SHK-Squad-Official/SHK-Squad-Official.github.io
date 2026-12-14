@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shakibhasan.github.io/sitemap.xml
+Sitemap: https://shk-squad-official.github.io/sitemap.xml
